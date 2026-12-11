@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/services", "destination": "/index.html" },
+    { "source": "/industries", "destination": "/index.html" },
+    { "source": "/work", "destination": "/index.html" },
+    { "source": "/insights", "destination": "/index.html" },
+    { "source": "/insights/:slug", "destination": "/index.html" },
+    { "source": "/team", "destination": "/index.html" },
+    { "source": "/contact", "destination": "/index.html" }
+  ]
+}
